@@ -397,6 +397,26 @@ html.dark .filter-btn.active { background: var(--accent); border-color: var(--ac
 .pub-title a:hover { color: var(--accent); }
 .pub-venue { font-size: 0.88rem; color: var(--ink-soft); display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
 .pub-note { font-size: 0.88rem; color: var(--muted); margin-top: 0.45rem; max-width: 68ch; }
+.pub-links { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
+.pub-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line));
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-deep);
+  transition: all 0.18s ease;
+}
+html.dark .pub-link { color: var(--accent); }
+.pub-link:hover {
+  background: var(--accent-deep);
+  border-color: var(--accent-deep);
+  color: #fdfcfa;
+  text-decoration: none;
+}
+html.dark .pub-link:hover { background: var(--accent); border-color: var(--accent); color: #221d30; }
 .badge {
   font-size: 0.72rem;
   font-weight: 700;
@@ -521,6 +541,9 @@ html.dark .badge-workshop { color: var(--accent); }
   font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
 }
 .proj .muted { font-size: 0.83rem; }
+.proj-featured { grid-column: 1 / -1; padding: 1.6rem 1.7rem; }
+.proj-featured h3 { font-size: 1.25rem; }
+.proj-featured p { max-width: 80ch; }
 
 /* skills */
 .skills {
@@ -591,6 +614,7 @@ html.dark .skill-label { color: var(--accent); }
   font-weight: 600;
   margin-bottom: 0.9rem;
 }
+.service-h { margin-top: 1.9rem; }
 .service-list { list-style: none; }
 .service-list li {
   padding: 0.55rem 0;

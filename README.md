@@ -70,4 +70,11 @@ Duplicate a `<li>` inside the news list:
 ## Adding a publication
 
 Duplicate an `<article class="pub">` block inside `#publications`. Set `data-type` to
-`conf`, `workshop`, or `review` so the filter buttons keep working.
+`conf` or `workshop` so the filter buttons keep working.
+
+The title is a link to the paper. Below it, the `<p class="pub-links">` row holds one
+small button (`<a class="pub-link" href="...">`) per resource: `arXiv`, `PDF`,
+`ACL Anthology`, `Project website`, `Code`. Add or remove buttons there.
+
+The best links to use are the ones in your CV: the paper's DOI page, ACL Anthology
+page, or PDF, not a search result.
